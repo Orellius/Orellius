@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://orellius.ai">
+  <a href="https://github.com/Orellius?tab=repositories">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg" />
@@ -60,7 +60,7 @@
 </p>
 
 <p align="center">
-  <a href="https://orellius.ai">
+  <a href="https://github.com/Orellius?tab=repositories">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/more-strip-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="assets/more-strip-light.svg" />
