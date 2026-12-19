@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="215" viewBox="0 0 580 215" fill="none">
+  <defs>
+    <linearGradient id="cb-light-kly" x1="0" y1="0" x2="580" y2="215" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F4F7FB"/>
+    </linearGradient>
+    <radialGradient id="cg-light-kly" cx="12%" cy="22%" r="55%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="579" height="214" rx="16" fill="url(#cb-light-kly)" stroke="#D4DCE7" stroke-width="1"/>
+  <rect x="1" y="1" width="578" height="213" rx="15" fill="url(#cg-light-kly)"/>
+  <rect x="26" y="0" width="92" height="2" rx="1" fill="#F59E0B" opacity="0.85"/>
+
+  <g transform="translate(26,28)">
+    
+    <rect x="0" y="0" width="76" height="76" rx="14" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+    <path d="M16 20 L24 14 H58 L62 22 V56 L54 62 H18 L14 54 Z" stroke="#F59E0B" stroke-width="1.6" fill="#F59E0B" fill-opacity="0.08" stroke-linejoin="round"/>
+    <path d="M24 29 L36 38 L24 47" stroke="#0F172A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <line x1="40" y1="47" x2="52" y2="47" stroke="#F59E0B" stroke-width="3" stroke-linecap="round"/>
+    <line x1="8" y1="30" x2="18" y2="30" stroke="#F59E0B" stroke-width="1.5" stroke-linecap="round" opacity="0.8"/>
+    <line x1="56" y1="24" x2="68" y2="24" stroke="#0F172A" stroke-width="1.5" stroke-linecap="round" opacity="0.6"/>
+  </g>
+
+  <text x="122" y="54" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1" fill="#F59E0B">RUST  •  AGPL-3.0</text>
+  <text x="550" y="54" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#64748B">v0.3.3</text>
+
+  <text x="122" y="96" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', system-ui, sans-serif" font-size="34" font-weight="750" letter-spacing="-0.8" fill="#0F172A">kly</text>
+
+  <line x1="26" y1="126" x2="554" y2="126" stroke="#E2E8F0" stroke-width="1"/>
+
+  <text x="26" y="156" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', system-ui, sans-serif" font-size="14.5" font-weight="500" fill="#0F172A" opacity="0.92">Single-binary macOS CLI toolbox &amp; 3-tool MCP server</text>
+  <text x="26" y="182" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#475569">0.14 ms built-ins  •  150 ms orphan-pipe  •  FSEvents</text>
+</svg>
