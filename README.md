@@ -4,5 +4,5 @@
 
 <p align="center">
   allergic to Electron, SaaS wrappers, and sitting still.<br/>
-  40 PRs a day, half of them deleted by Friday &middot; <a href="https://orellius.ai">orellius.ai</a> &middot; <a href="https://x.com/relohay">@relohay</a>
+  <a href="https://orellius.ai">orellius.ai</a> &middot; <a href="https://x.com/relohay">@relohay</a>
 </p>
